@@ -1,1 +1,3 @@
-Welcome to the planckforth wiki!
+Welcome to the PlanckForth wiki!
+
+- [Benchmarks](https://github.com/nineties/planckforth/wiki/benchmark)
