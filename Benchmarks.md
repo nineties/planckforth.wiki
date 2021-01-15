@@ -1,8 +1,8 @@
 # Environment
 
-- Intel(R) Xeon(R) CPU E5-2673 v3 @ 2.40GHz
-- 6.7914 GB
-- Linux fv-az16-897 5.4.0-1032-azure #33~18.04.1-Ubuntu SMP Tue Nov 17 11:40:52 UTC 2020 x86_64 x86_64 x86_64 GNU/Linux
+- Intel(R) Xeon(R) CPU E5-2673 v4 @ 2.30GHz
+- 6.79139 GB
+- Linux fv-az16-978 5.4.0-1036-azure #38~18.04.1-Ubuntu SMP Wed Jan 6 18:26:30 UTC 2021 x86_64 x86_64 x86_64 GNU/Linux
 
 # Benchmarks
 ## Bootstrap Time
@@ -10,25 +10,25 @@
 
 | runtime implementation | execution time (sec) |
 |:-----------------------|---------------------:|
-| i386-linux-handwritten | 0.180 |
-| gcc (Ubuntu 7.5.0-3ubuntu1~18.04) 7.5.0 | 0.295 |
-| Python 3.6.9 | 139.669 |
+| i386-linux-handwritten | 0.179 |
+| gcc (Ubuntu 7.5.0-3ubuntu1~18.04) 7.5.0 | 0.289 |
+| Python 3.6.9 | 138.035 |
 
 ## Fib(30)
 `./planck < bootstrap.fs benchmark/fib.fs`
 
 | runtime implementation | execution time (sec) |
 |:-----------------------|---------------------:|
-| i386-linux-handwritten | 0.315 |
-| gcc (Ubuntu 7.5.0-3ubuntu1~18.04) 7.5.0 | 0.557 |
-| Python 3.6.9 | 308.728 |
+| i386-linux-handwritten | 0.321 |
+| gcc (Ubuntu 7.5.0-3ubuntu1~18.04) 7.5.0 | 0.575 |
+| Python 3.6.9 | 311.500 |
 
 ## Matmul
 `./planck < bootstrap.fs benchmark/matmul.fs`
 
 | runtime implementation | execution time (sec) |
 |:-----------------------|---------------------:|
-| i386-linux-handwritten | 0.308 |
-| gcc (Ubuntu 7.5.0-3ubuntu1~18.04) 7.5.0 | 0.563 |
-| Python 3.6.9 | 293.633 |
+| i386-linux-handwritten | 0.333 |
+| gcc (Ubuntu 7.5.0-3ubuntu1~18.04) 7.5.0 | 0.625 |
+| Python 3.6.9 | 304.065 |
 
